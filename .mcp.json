@@ -8,8 +8,9 @@
       "type": "http",
       "url": "https://huggingface.co/mcp?login"
     },
-    "wxo-docs": {    
-        "url": "https://developer.watson-orchestrate.ibm.com/mcp"
-        }
+    "wxo-docs": {
+      "type": "http",
+      "url": "https://developer.watson-orchestrate.ibm.com/mcp"
+    }
   }
 }
