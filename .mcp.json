@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "mslearn": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp"
+    },
+    "huggingface": {
+      "type": "http",
+      "url": "https://huggingface.co/mcp?login"
+    },
+    "wxo-docs": {    
+        "url": "https://developer.watson-orchestrate.ibm.com/mcp"
+        }
+  }
+}
